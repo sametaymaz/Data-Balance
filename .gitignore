@@ -1,0 +1,44 @@
+# Paper revision scripts (not part of the codebase)
+fix_*.py
+add_table_*.py
+rewrite_*.py
+update_*.py
+build_response_letter.py
+apply_text_to_docx.py
+format_normalizer.py
+dump_paras.py
+restructure_results_discussion.py
+fix_conclusion_and_shap.py
+fix_all_references.py
+fix_para_refs_to_sections.py
+generate_figure_s2.py
+compute_all_methods_metrics.py
+compute_range_filter*.py
+update_tables_highlight_gans.py
+update_with_tabular_f1.py
+
+# Temp / scratch files
+xxx.py
+ssss.py
+quick_test.py
+run_test2.py
+optcalisan.py
+testsn.csv
+
+# Word documents (paper files)
+*.docx
+
+# Large output directories
+gan_results/
+gan_diversity_results/
+ml_pipeline_results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
